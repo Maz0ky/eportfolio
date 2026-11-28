@@ -531,6 +531,12 @@ a.cred:hover { border-color: var(--border-2); }
 .mcard-top h2 { font-size: 2.6rem; letter-spacing: -.045em; }
 .mcard-top p { margin: 4px 0 0; opacity: .8; font-size: .88rem; }
 .mcard-top .todo-inline { color: #fff; background: rgba(255,255,255,.18); }
+.mcard-top.has-photo { min-height: 270px; background: #0b0b16; }
+.mcard-top > .mcard-photo { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.mcard:hover .mcard-photo { transform: scale(1.04); }
+.mcard-top.has-photo::after { background: linear-gradient(to top, rgba(6,6,14,.88), rgba(6,6,14,.2) 55%, rgba(6,6,14,.5)); -webkit-mask-image: none; mask-image: none; }
+.photo-credit { margin: 0; padding: 0 24px 14px; font-size: .7rem; color: var(--muted); }
+.photo-credit a { color: inherit; }
 .mcard-body { padding: 24px; flex: 1; }
 .mcard-body h3 { font: 500 .72rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 0 0 6px; }
 .mcard-body h3 ~ h3 { margin-top: 18px; }
