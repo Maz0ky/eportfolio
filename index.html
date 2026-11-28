@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathieu Brunot · ePortfolio</title>
+  <meta name="description" content="ePortfolio of Mathieu Brunot, engineering apprentice in Digital Sciences at INP-ENSEEIHT (Toulouse): projects, career, mobility, passions and civic engagement.">
+  <meta name="author" content="Mathieu Brunot">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Mathieu Brunot · ePortfolio">
+  <meta property="og:description" content="Engineering apprentice at INP-ENSEEIHT. AI vision, networks, software, and a growing focus on cybersecurity.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/portrait-sm.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b7bff'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EMB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply saved theme and language before first paint (no flash).
+    (function () {
+      var d = document.documentElement, t, l;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      var q = /[?&]lang=(en|fr)/.exec(location.search);
+      if (q) l = q[1];
+      if (t) d.dataset.theme = t;
+      if (l === 'fr' || l === 'en') d.lang = l;
+      d.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+
+<!-- Icon sprite (Lucide-style, stroke icons) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9V3z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M16 13H8M16 17H8M10 9H8"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65M22 12.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect width="20" height="12" x="2" y="6" rx="4"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.94 14.5A2 2 0 0 0 8.5 13.06l-6.13-1.58a.5.5 0 0 1 0-.96L8.5 8.94A2 2 0 0 0 9.94 7.5l1.58-6.13a.5.5 0 0 1 .96 0L14.06 7.5A2 2 0 0 0 15.5 8.94l6.13 1.58a.5.5 0 0 1 0 .96L15.5 13.06a2 2 0 0 0-1.44 1.44l-1.58 6.13a.5.5 0 0 1-.96 0z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-aid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+    <symbol id="i-mega" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path d="M2 5l3 11h14l3-11-6 6-4-7-4 7-6-6z"/><path d="M5 20h14"/></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M19.44 7.85c-.05.32.06.65.29.88l1.57 1.57a2.4 2.4 0 0 1 0 3.4l-1.61 1.62a.98.98 0 0 1-.84.27c-.47-.07-.8-.48-.97-.92a2.5 2.5 0 1 0-3.21 3.21c.45.17.86.5.93.97a.98.98 0 0 1-.28.84l-1.61 1.61a2.4 2.4 0 0 1-3.4 0l-1.57-1.57a1.03 1.03 0 0 0-.88-.29c-.49.08-.84.5-1.02.97a2.5 2.5 0 1 1-3.24-3.24c.47-.18.9-.53.97-1.02a1.03 1.03 0 0 0-.29-.88L2.7 13.7a2.4 2.4 0 0 1 0-3.4L4.23 8.77c.24-.24.58-.35.92-.3.51.08.88.53 1.07 1.01a2.5 2.5 0 1 0 3.26-3.26c-.48-.2-.93-.56-1.01-1.07-.05-.34.06-.68.3-.92L10.3 2.7a2.4 2.4 0 0 1 3.4 0l1.57 1.57c.23.23.56.34.88.29.49-.07.84-.5 1.02-.97a2.5 2.5 0 1 1 3.24 3.24c-.47.18-.9.53-.97 1.02Z"/></symbol>
+    <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M4.93 4.93c4.08 4.08 4.08 10.06 0 14.14M19.07 4.93c-4.08 4.08-4.08 10.06 0 14.14M2 12h20M12 2v20"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  </defs>
+</svg>
+
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="fr">Aller au contenu</span></a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#welcome" aria-label="Mathieu Brunot">
+      <img class="brand-avatar" src="assets/img/portrait-sm.jpg" alt="" width="36" height="36">
+      <span class="brand-text">Mathieu Brunot</span>
+    </a>
+    <nav class="tabs" aria-label="Sections">
+      <span class="tab-indicator" aria-hidden="true"></span>
+      <a href="#welcome" data-nav><span class="en">Welcome</span><span class="fr">Accueil</span></a>
+      <a href="#projects" data-nav><span class="en">Projects</span><span class="fr">Projets</span></a>
+      <a href="#career" data-nav><span class="en">Career</span><span class="fr">Carrière</span></a>
+      <a href="#mobility" data-nav><span class="en">Mobility</span><span class="fr">Mobilité</span></a>
+      <a href="#passions" data-nav>Passions</a>
+      <a href="#civic" data-nav><span class="en">Civic Engagement</span><span class="fr">Engagement citoyen</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Language / Langue">
+        <button type="button" data-lang="en" lang="en">EN</button>
+        <button type="button" data-lang="fr" lang="fr">FR</button>
+      </div>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme" data-label-fr="Changer de thème">
+        <svg class="ic ic-sun"><use href="#i-sun"/></svg>
+        <svg class="ic ic-moon"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================ -->
+<!-- 01 · WELCOME                                                  -->
+<!-- ============================================================ -->
+<section class="panel" id="welcome" aria-labelledby="welcome-title">
+
+  <div class="hero wrap">
+    <div class="hero-copy">
+      <p class="pill"><span class="pulse"></span>INP-ENSEEIHT · <span class="en">Digital Sciences · Apprentice 2026–2029</span><span class="fr">Sciences du Numérique · Apprenti 2026–2029</span></p>
+      <h1 id="welcome-title">Mathieu Brunot</h1>
+      <p class="statement">
+        <span class="en">I build systems that work outside the lab — and I'm training to make them <em class="grad">secure</em>.</span>
+        <span class="fr">Je conçois des systèmes qui fonctionnent hors du labo — et je me forme à les rendre <em class="grad">sûrs</em>.</span>
+      </p>
+      <p class="hero-text en">First-year engineering apprentice in Toulouse. I come from a selective engineering track at Université Savoie Mont Blanc, where I finished top of my class in second year and shipped an AI vision system for a real farming client.</p>
+      <p class="hero-text fr">Élève ingénieur apprenti en première année à Toulouse. Je viens d'un cursus sélectif de l'Université Savoie Mont Blanc, où j'ai fini major de promotion en deuxième année et livré un système de vision par IA à un vrai client agricole.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects"><span class="en">See my projects</span><span class="fr">Voir mes projets</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-glass" href="#career"><span class="en">Career &amp; CV</span><span class="fr">Carrière &amp; CV</span></a>
+      </div>
+      <ul class="hero-meta">
+        <li><svg class="ic"><use href="#i-pin"/></svg>Toulouse, France</li>
+        <li><svg class="ic"><use href="#i-brief"/></svg><span class="en">Apprentice at</span><span class="fr">Apprenti chez</span>&nbsp;<span class="todo-inline">[Entreprise]</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-visual">
+      <div class="portrait-wrap">
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <img class="portrait" src="assets/img/portrait.jpg" alt="Portrait of Mathieu Brunot" data-alt-fr="Portrait de Mathieu Brunot" width="900" height="900">
+        <div class="float-chip c1"><svg class="ic"><use href="#i-eye"/></svg><span><b>92.4%</b> mAP50</span></div>
+        <div class="float-chip c2"><svg class="ic"><use href="#i-shield"/></svg><span class="en">Cybersecurity</span><span class="fr">Cybersécurité</span></div>
+        <div class="float-chip c3"><svg class="ic"><use href="#i-trophy"/></svg><span class="en">Top of class, Y2</span><span class="fr">Major de L2</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Python</span><span>Go</span><span>C</span><span>TypeScript</span><span>React</span><span>Linux</span><span>Docker</span><span>TCP/IP</span><span>YOLO</span><span>OpenCV</span><span>CUDA</span><span>Raspberry Pi</span><span>Kotlin</span><span>Java</span><span>Git</span><span>Neo4j</span>
+      <span>Python</span><span>Go</span><span>C</span><span>TypeScript</span><span>React</span><span>Linux</span><span>Docker</span><span>TCP/IP</span><span>YOLO</span><span>OpenCV</span><span>CUDA</span><span>Raspberry Pi</span><span>Kotlin</span><span>Java</span><span>Git</span><span>Neo4j</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="en">At a glance</span><span class="fr">En bref</span></p>
+      <h2><span class="en">Student, apprentice, <em>builder</em></span><span class="fr">Étudiant, apprenti, <em>bâtisseur</em></span></h2>
+    </div>
+
+    <div class="bento">
+      <article class="tile b-now reveal" data-spot>
+        <span class="tile-label"><span class="dot-live"></span><span class="en">Now</span><span class="fr">Maintenant</span></span>
+        <h3><span class="en">Engineering apprentice</span><span class="fr">Élève ingénieur apprenti</span></h3>
+        <p class="en">Digital Sciences at INP-ENSEEIHT, alternating school and company periods over three years.</p>
+        <p class="fr">Sciences du Numérique à l'INP-ENSEEIHT, en alternance école / entreprise sur trois ans.</p>
+        <p class="todo">Ajouter l'entreprise, l'équipe et ton rôle (1–2 phrases, en EN et FR).</p>
+      </article>
+
+      <article class="tile b-stat reveal" data-spot>
+        <svg class="ic tile-ic"><use href="#i-trophy"/></svg>
+        <strong class="big">1<sup>st</sup></strong>
+        <p class="en">of my class in year 2 (CMI Computer Science)</p>
+        <p class="fr">major de promotion en L2 (CMI Informatique)</p>
+      </article>
+
+      <article class="tile b-stat reveal" data-spot>
+        <svg class="ic tile-ic"><use href="#i-zap"/></svg>
+        <strong class="big grad">35×</strong>
+        <p class="en">lower latency on the robot: 7 s → 0.2 s</p>
+        <p class="fr">de latence en moins sur le robot : 7 s → 0,2 s</p>
+      </article>
+
+      <a class="tile b-erable reveal" href="#projects">
+        <img src="assets/img/erable-color.jpg" alt="" loading="lazy">
+        <div class="b-erable-body">
+          <span class="tile-label"><span class="en">Featured project</span><span class="fr">Projet phare</span></span>
+          <h3><span class="en">ERABLE — AI vision for a farm robot</span><span class="fr">ERABLE — vision IA pour robot agricole</span></h3>
+          <p class="en">Slug detection &amp; 3D localisation, day and night. 92.4% mAP50.</p>
+          <p class="fr">Détection et localisation 3D de limaces, jour et nuit. 92,4 % mAP50.</p>
+          <span class="tile-link"><span class="en">Read the case study</span><span class="fr">Lire l'étude de cas</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></span>
+        </div>
+      </a>
+
+      <article class="tile b-focus reveal" data-spot>
+        <svg class="ic tile-ic"><use href="#i-shield"/></svg>
+        <h3><span class="en">Next: cybersecurity</span><span class="fr">Ensuite : la cyber</span></h3>
+        <p class="en">TryHackMe, networks, Linux, cryptography, and soon CTFs.</p>
+        <p class="fr">TryHackMe, réseaux, Linux, crypto, et bientôt des CTF.</p>
+      </article>
+
+      <article class="tile b-lang reveal" data-spot>
+        <svg class="ic tile-ic"><use href="#i-globe"/></svg>
+        <strong class="big">B2</strong>
+        <p class="en">English · Duolingo English Test 125/160</p>
+        <p class="fr">Anglais · Duolingo English Test 125/160</p>
+      </article>
+
+      <article class="tile b-before reveal" data-spot>
+        <span class="tile-label"><span class="en">Before</span><span class="fr">Avant</span></span>
+        <h3><span class="en">CMI Computer Science, USMB</span><span class="fr">CMI Informatique, USMB</span></h3>
+        <p class="en">A selective Master's-track engineering programme with a research project every semester: 2nd in year 1, top of the class in year 2, BSc with honours.</p>
+        <p class="fr">Un cursus sélectif renforcé, avec un projet de recherche chaque semestre : 2e en L1, major en L2, licence mention Bien.</p>
+      </article>
+    </div>
+
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="en">Journey</span><span class="fr">Parcours</span></p>
+      <h2><span class="en">Year by year</span><span class="fr">Année après année</span></h2>
+    </div>
+    <ol class="years reveal">
+      <li>
+        <time>2023</time>
+        <ul>
+          <li><span class="en">Baccalauréat with honours (CS &amp; Maths)</span><span class="fr">Bac mention Bien (NSI &amp; Maths)</span></li>
+          <li><span class="en">Start of the CMI track</span><span class="fr">Entrée en CMI Informatique</span></li>
+        </ul>
+      </li>
+      <li>
+        <time>2024</time>
+        <ul>
+          <li><span class="en">2nd of the class, year 1</span><span class="fr">2e de la promo en L1</span></li>
+          <li><span class="en">Pygame platformer project</span><span class="fr">Projet de jeu Pygame</span></li>
+        </ul>
+      </li>
+      <li>
+        <time>2025</time>
+        <ul>
+          <li><span class="en">Top of the class, year 2</span><span class="fr">Major de promotion en L2</span></li>
+          <li><span class="en">React / TypeScript internship</span><span class="fr">Stage React / TypeScript</span></li>
+          <li><span class="en">Head of Communication, Student Union</span><span class="fr">Responsable com', BDE</span></li>
+        </ul>
+      </li>
+      <li class="is-now">
+        <time>2026</time>
+        <ul>
+          <li><span class="en">ERABLE delivered to the client</span><span class="fr">ERABLE livré au client</span></li>
+          <li><span class="en">BSc with honours</span><span class="fr">Licence mention Bien</span></li>
+          <li><span class="en">Apprentice engineer at ENSEEIHT</span><span class="fr">Ingénieur apprenti à l'ENSEEIHT</span></li>
+        </ul>
+      </li>
+    </ol>
+
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="en">Toolbox</span><span class="fr">Boîte à outils</span></p>
+      <h2><span class="en">What I work with</span><span class="fr">Mes outils</span></h2>
+    </div>
+    <div class="skills">
+      <div class="skill reveal" data-spot><svg class="ic"><use href="#i-code"/></svg><h3><span class="en">Languages</span><span class="fr">Langages</span></h3><ul><li>Python</li><li>C</li><li>Go</li><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>Kotlin</li><li>Bash</li><li>SQL</li><li>Ada</li><li>Prolog</li></ul></div>
+      <div class="skill reveal" data-spot><svg class="ic"><use href="#i-network"/></svg><h3><span class="en">Networks &amp; security</span><span class="fr">Réseaux &amp; sécurité</span></h3><ul><li>TCP/IP</li><li>Routing</li><li>IPv4 / IPv6</li><li>TCP / UDP</li><li>SSH</li><li>DNS</li><li>Sockets</li><li><span class="en">Cryptography basics</span><span class="fr">Bases de crypto</span></li><li>TryHackMe</li></ul></div>
+      <div class="skill reveal" data-spot><svg class="ic"><use href="#i-cpu"/></svg><h3><span class="en">Systems &amp; embedded</span><span class="fr">Systèmes &amp; embarqué</span></h3><ul><li>Linux / Debian</li><li>Docker</li><li>VMs</li><li>Raspberry Pi</li><li>GPIO</li><li>I²C</li><li>Multithreading</li></ul></div>
+      <div class="skill reveal" data-spot><svg class="ic"><use href="#i-eye"/></svg><h3><span class="en">AI &amp; vision</span><span class="fr">IA &amp; vision</span></h3><ul><li>YOLO (Ultralytics)</li><li>OpenCV</li><li><span class="en">Instance segmentation</span><span class="fr">Segmentation d'instance</span></li><li><span class="en">CUDA training</span><span class="fr">Entraînement CUDA</span></li><li><span class="en">Dataset annotation</span><span class="fr">Annotation de données</span></li></ul></div>
+      <div class="skill reveal" data-spot><svg class="ic"><use href="#i-layers"/></svg><h3>Web &amp; mobile</h3><ul><li>React</li><li>Refine</li><li>Ant Design</li><li>REST APIs</li><li>Socket.io</li><li>Android (Kotlin)</li></ul></div>
+      <div class="skill reveal" data-spot><svg class="ic"><use href="#i-database"/></svg><h3><span class="en">Data &amp; methods</span><span class="fr">Données &amp; méthodes</span></h3><ul><li>MySQL</li><li>MongoDB</li><li>Neo4j (Cypher)</li><li>Git / GitFlow</li><li>GitLab</li><li>Agile</li></ul></div>
+    </div>
+
+    <div class="next-links reveal">
+      <a href="#projects" class="next-card" data-spot><span class="next-num">02</span><strong><span class="en">Projects</span><span class="fr">Projets</span></strong><span class="en">ERABLE case study and more</span><span class="fr">L'étude de cas ERABLE et plus</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+      <a href="#career" class="next-card" data-spot><span class="next-num">03</span><strong><span class="en">Career</span><span class="fr">Carrière</span></strong><span class="en">Job ad, CV, LinkedIn, interviews, pitch</span><span class="fr">Offre, CV, LinkedIn, entretiens, pitch</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+      <a href="#mobility" class="next-card" data-spot><span class="next-num">04</span><strong><span class="en">Mobility</span><span class="fr">Mobilité</span></strong><span class="en">Three international plans</span><span class="fr">Trois projets à l'international</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 02 · PROJECTS                                                 -->
+<!-- ============================================================ -->
+<section class="panel" id="projects" aria-labelledby="projects-title">
+  <div class="page-head wrap">
+    <p class="pill">02 · <span class="en">Projects</span><span class="fr">Projets</span></p>
+    <h1 id="projects-title"><span class="en">Things I built, and what they <em>taught me</em></span><span class="fr">Ce que j'ai construit, et ce que ça m'a <em>appris</em></span></h1>
+    <p class="lead en">Each project follows the same frame: context, my role, what I did, results, and lessons learnt. Company work is shown at the level of skills and tools, never client secrets.</p>
+    <p class="lead fr">Chaque projet suit le même cadre : contexte, rôle, actions, résultats et leçons. Le travail en entreprise est présenté par les compétences et les outils, jamais par les secrets des clients.</p>
+  </div>
+
+  <div class="wrap">
+    <article class="case reveal" id="erable">
+      <div class="case-hero">
+        <img src="assets/img/erable-color.jpg" alt="" loading="lazy">
+        <div class="case-hero-body">
+          <p class="pill pill-dark"><span class="en">Featured · Client project · 2025–2026</span><span class="fr">Projet phare · Client réel · 2025–2026</span></p>
+          <h2><span class="en">ERABLE — AI vision for an autonomous farm robot</span><span class="fr">ERABLE — une IA de vision pour un robot agricole autonome</span></h2>
+          <p class="en">Detecting and locating slugs in 3D, day and night, without pesticides. Team of four, final-year BSc.</p>
+          <p class="fr">Détecter et localiser des limaces en 3D, de jour comme de nuit, sans pesticides. Équipe de quatre, L3.</p>
+        </div>
+      </div>
+
+      <div class="case-metrics">
+        <div><strong>92.4%</strong><span class="en">mask mAP50</span><span class="fr">mAP50 masque</span></div>
+        <div><strong>89.1%</strong><span class="en">precision</span><span class="fr">précision</span></div>
+        <div><strong>91.5%</strong><span class="en">recall</span><span class="fr">rappel</span></div>
+        <div><strong>4.9 ms</strong><span class="en">inference</span><span class="fr">inférence</span></div>
+        <div><strong>7s → 0.2s</strong><span class="en">end-to-end latency</span><span class="fr">latence de bout en bout</span></div>
+      </div>
+
+      <div class="case-body">
+        <div class="star">
+          <div class="star-step"><span class="star-n">01</span><div>
+            <h3><span class="en">Context</span><span class="fr">Contexte</span></h3>
+            <p class="en">A market gardener was losing yield to slugs. The client asked for a straddle robot able to spot pests in the greenhouse, locate them precisely, and work day and night.</p>
+            <p class="fr">Un maraîcher perdait du rendement à cause des limaces. Le client voulait un robot enjambeur capable de repérer les nuisibles dans la serre, de les localiser précisément, de jour comme de nuit.</p>
+          </div></div>
+          <div class="star-step"><span class="star-n">02</span><div>
+            <h3><span class="en">My role</span><span class="fr">Mon rôle</span></h3>
+            <p class="en">Vision and embedded side: training the detection model, building the network video pipeline between Raspberry Pis, and driving the lighting hardware.</p>
+            <p class="fr">Partie vision et embarqué : entraînement du modèle de détection, chaîne vidéo réseau entre Raspberry Pi, pilotage de l'éclairage.</p>
+          </div></div>
+          <div class="star-step"><span class="star-n">03</span><div>
+            <h3><span class="en">What I did</span><span class="fr">Ce que j'ai fait</span></h3>
+            <ul class="en">
+              <li>Moved from box detection to <b>instance segmentation</b> for exact geometry, on a 400-image dataset outlined point by point (70/20/10 split), trained on GPU with CUDA.</li>
+              <li>Built <b>3D localisation</b> with two orthogonal cameras (top view → X/Y, side view → Z) and optical calibration from pixels to centimetres.</li>
+              <li>Streamed video over <b>TCP</b> from a Raspberry Pi 3 to a Raspberry Pi 5, with automatic recovery when the link drops.</li>
+              <li>Split capture and inference into <b>separate threads</b> so the model always works on the freshest frame.</li>
+              <li>Switched IR LED lighting automatically from a light sensor (<b>GPIO</b>) and a relay board over <b>I²C</b>.</li>
+            </ul>
+            <ul class="fr">
+              <li>Passage de la détection par boîtes à la <b>segmentation d'instance</b> pour une géométrie exacte, sur 400 images détourées point par point (70/20/10), entraînement GPU avec CUDA.</li>
+              <li><b>Localisation 3D</b> avec deux caméras orthogonales (vue de haut → X/Y, vue de côté → Z) et calibration optique pixels → centimètres.</li>
+              <li>Flux vidéo en <b>TCP</b> d'un Raspberry Pi 3 vers un Raspberry Pi 5, avec reprise automatique en cas de coupure.</li>
+              <li>Capture et inférence dans des <b>threads séparés</b> : le modèle travaille toujours sur l'image la plus récente.</li>
+              <li>Éclairage LED infrarouge automatique via un capteur de luminosité (<b>GPIO</b>) et une carte relais en <b>I²C</b>.</li>
+            </ul>
+          </div></div>
+          <div class="star-step"><span class="star-n">04</span><div>
+            <h3><span class="en">Results</span><span class="fr">Résultats</span></h3>
+            <p class="en">Latency cut from <b>7,000 ms to 200 ms</b>. Detection around 95% on the colour camera and 75% in infrared. Delivered with a live demo at the final defence.</p>
+            <p class="fr">Latence ramenée de <b>7 000 ms à 200 ms</b>. Détection d'environ 95 % en caméra couleur et 75 % en infrarouge. Livré avec une démonstration en direct à la soutenance.</p>
+          </div></div>
+          <div class="star-step lesson"><span class="star-n"><svg class="ic"><use href="#i-sparkles"/></svg></span><div>
+            <h3><span class="en">Lessons</span><span class="fr">Leçons</span></h3>
+            <p class="en">Agile sprints are hard to fix when hardware arrives late: we validated technology "bricks" one by one instead. Measuring before optimising turned a 7-second lag into a clear threading fix.</p>
+            <p class="fr">Des sprints Agile sont difficiles à figer quand le matériel arrive en retard : nous avons validé les « briques » techniques une par une. Mesurer avant d'optimiser a transformé 7 secondes de retard en un correctif de threads évident.</p>
+          </div></div>
+          <ul class="tags"><li>Python</li><li>YOLO</li><li>OpenCV</li><li>CUDA</li><li>Raspberry Pi</li><li>TCP/IP</li><li>I²C · GPIO</li><li>GitFlow</li></ul>
+        </div>
+
+        <div class="gallery">
+          <figure><button type="button" data-lightbox><img src="assets/img/erable-annotation.jpg" alt="A slug on gravel being outlined point by point for the dataset" data-alt-fr="Une limace sur du gravier détourée point par point" loading="lazy" width="653" height="585"></button><figcaption><span class="en">Hand outlining for segmentation.</span><span class="fr">Détourage manuel pour la segmentation.</span></figcaption></figure>
+          <figure><button type="button" data-lightbox><img src="assets/img/erable-segmentation.jpg" alt="The trained model segmenting a slug on gravel with 91% confidence" data-alt-fr="Le modèle segmente une limace avec 91 % de confiance" loading="lazy" width="611" height="548"></button><figcaption><span class="en">Model output: slug, 91%.</span><span class="fr">Sortie du modèle : limace, 91 %.</span></figcaption></figure>
+          <figure><button type="button" data-lightbox><img src="assets/img/erable-color.jpg" alt="A slug on lettuce leaves seen by the colour camera" data-alt-fr="Une limace sur des feuilles de salade, caméra couleur" loading="lazy" width="1019" height="677"></button><figcaption><span class="en">Colour camera, ~95% detection.</span><span class="fr">Caméra couleur, ~95 % de détection.</span></figcaption></figure>
+          <figure><button type="button" data-lightbox><img src="assets/img/erable-ir.jpg" alt="The same scene seen by the infrared camera" data-alt-fr="La même scène vue par la caméra infrarouge" loading="lazy" width="896" height="596"></button><figcaption><span class="en">Infrared camera, ~75% detection.</span><span class="fr">Caméra infrarouge, ~75 % de détection.</span></figcaption></figure>
+          <figure class="g-wide"><button type="button" data-lightbox><img src="assets/img/erable-render.jpg" alt="Live detection output on two camera feeds, with slugs outlined and 3D distances overlaid" data-alt-fr="Sortie en direct sur les deux caméras, limaces détourées et distances 3D affichées" loading="lazy" width="1200" height="743"></button><figcaption><span class="en">Live output: both camera feeds, detections and 3D distances.</span><span class="fr">Sortie en direct : les deux caméras, détections et distances 3D.</span></figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="company-card reveal">
+      <div class="company-icon"><svg class="ic"><use href="#i-brief"/></svg></div>
+      <div>
+        <p class="eyebrow"><span class="en">Apprenticeship · 2026 →</span><span class="fr">Alternance · 2026 →</span></p>
+        <h3><span class="en">Company missions</span><span class="fr">Missions en entreprise</span></h3>
+        <p class="todo">Décrire tes premières missions avec le même cadre (contexte, tâche, action, résultat), en termes généraux : « sécurisation du déploiement d'un service web interne », outils, effet mesurable. Demander l'accord du tuteur avant publication.</p>
+      </div>
+    </article>
+
+    <div class="section-head section-head-row reveal">
+      <div>
+        <p class="eyebrow"><span class="en">More work</span><span class="fr">Autres projets</span></p>
+        <h2><span class="en">Selected projects</span><span class="fr">Projets choisis</span></h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter" data-label-fr="Filtrer">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true"><span class="en">All</span><span class="fr">Tous</span></button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter" data-filter="algo" aria-pressed="false"><span class="en">Algorithms</span><span class="fr">Algo</span></button>
+        <button type="button" class="filter" data-filter="systems" aria-pressed="false"><span class="en">Systems</span><span class="fr">Systèmes</span></button>
+        <button type="button" class="filter" data-filter="games" aria-pressed="false"><span class="en">Games</span><span class="fr">Jeux</span></button>
+      </div>
+    </div>
+
+    <div class="project-grid">
+      <article class="pcard reveal" data-cat="web" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-layers"/></svg></span><p class="pcard-meta"><span class="en">Internship · May–Jul 2025</span><span class="fr">Stage · mai–juil. 2025</span></p></div>
+        <h3>SmartLab / LA-Scholar</h3>
+        <p class="en">Teaching platform used by computer science teachers at USMB to create lab exercises and follow students live. I took over an existing React/TypeScript/Refine codebase in pair with another intern, integrating REST APIs and real-time updates with Socket.io.</p>
+        <p class="fr">Plateforme utilisée par les enseignants d'informatique de l'USMB pour créer des TP et suivre les étudiants en direct. Reprise d'une base React/TypeScript/Refine en binôme, intégration d'API REST et du temps réel avec Socket.io.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Refine</li><li>Socket.io</li><li>Docker</li></ul>
+      </article>
+
+      <article class="pcard reveal" data-cat="algo" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-network"/></svg></span><p class="pcard-meta"><span class="en">Research · BSc year 3</span><span class="fr">Recherche · L3</span></p></div>
+        <h3><span class="en">Vertex cover, beyond NP-completeness</span><span class="fr">Couverture par sommets, au-delà du NP-complet</span></h3>
+        <p class="en">How to still get answers to a hard problem: an NP-completeness proof, a 2-approximation algorithm, fixed-parameter algorithms and kernelisation, implemented and compared.</p>
+        <p class="fr">Comment répondre quand même à un problème difficile : preuve de NP-complétude, 2-approximation, algorithmes FPT et kernelisation, implémentés et comparés.</p>
+        <ul class="tags"><li>Python</li><li>FPT</li><li><span class="en">Graphs</span><span class="fr">Graphes</span></li></ul>
+        <a class="plink" href="https://github.com/Maz0ky/VISI-S6" target="_blank" rel="noopener"><span class="en">Repository</span><span class="fr">Dépôt</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+
+      <article class="pcard reveal" data-cat="systems" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-server"/></svg></span><p class="pcard-meta"><span class="en">Concurrency · BSc year 3</span><span class="fr">Concurrence · L3</span></p></div>
+        <h3><span class="en">Race conditions in Go</span><span class="fr">Race conditions en Go</span></h3>
+        <p class="en">Advent of Code challenges solved with goroutines, used to study race conditions and how to synchronise shared state safely.</p>
+        <p class="fr">Des défis Advent of Code résolus avec des goroutines, pour étudier les race conditions et la synchronisation sûre d'un état partagé.</p>
+        <ul class="tags"><li>Go</li><li><span class="en">Concurrency</span><span class="fr">Concurrence</span></li></ul>
+        <a class="plink" href="https://github.com/Maz0ky/Race_Condition_OSEC501" target="_blank" rel="noopener"><span class="en">Repository</span><span class="fr">Dépôt</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+
+      <article class="pcard reveal" data-cat="algo" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-zap"/></svg></span><p class="pcard-meta"><span class="en">Graphs lab · BSc year 3</span><span class="fr">TP graphes · L3</span></p></div>
+        <h3><span class="en">From O(n²) to O(n+m)</span><span class="fr">De O(n²) à O(n+m)</span></h3>
+        <p class="en">Profiled a naive BFS, found the list <code>pop(0)</code> bottleneck and fixed it with a deque (24.7 s → linear time). Then generated and solved mazes with BFS and DFS.</p>
+        <p class="fr">Profilage d'un BFS naïf, repérage du goulot <code>pop(0)</code> et correction avec une deque (24,7 s → temps linéaire). Puis génération et résolution de labyrinthes en BFS et DFS.</p>
+        <ul class="tags"><li>Python</li><li>Profiling</li><li>BFS / DFS</li></ul>
+      </article>
+
+      <article class="pcard reveal" data-cat="games" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-gamepad"/></svg></span><p class="pcard-meta"><span class="en">Duo project · BSc year 2</span><span class="fr">Binôme · L2</span></p></div>
+        <h3><span class="en">Programmable platformer</span><span class="fr">Plateformer programmable</span></h3>
+        <p class="en">A Pygame platformer where you never control the hero directly: you drag and drop a timed sequence of moves, then watch it run. Five levels, a double interface, a dragon at the end.</p>
+        <p class="fr">Un jeu de plateforme Pygame où l'on ne contrôle jamais le héros directement : on glisse-dépose une séquence de mouvements, puis on la regarde s'exécuter. Cinq niveaux, une double interface, un dragon à la fin.</p>
+        <ul class="tags"><li>Python</li><li>Pygame</li></ul>
+        <a class="plink" href="https://github.com/Maz0ky/L2_Jeu_Pygame" target="_blank" rel="noopener"><span class="en">Repository</span><span class="fr">Dépôt</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+
+      <article class="pcard reveal" data-cat="games" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-code"/></svg></span><p class="pcard-meta"><span class="en">Logic programming · BSc year 3</span><span class="fr">Programmation logique · L3</span></p></div>
+        <h3><span class="en">"Ultimate Resit" in Prolog</span><span class="fr">« Rattrapage Ultime » en Prolog</span></h3>
+        <p class="en">A text adventure: wake up from a six-month coma at the library and pass four exams to save your year. The game engine is built on <code>read/1</code> and <code>call/1</code>.</p>
+        <p class="fr">Un jeu d'aventure textuel : on se réveille d'un coma de six mois à la BU et il faut réussir quatre épreuves pour sauver son année. Moteur bâti sur <code>read/1</code> et <code>call/1</code>.</p>
+        <ul class="tags"><li>Prolog</li></ul>
+        <a class="plink" href="https://github.com/Maz0ky/Prolog-Jeu" target="_blank" rel="noopener"><span class="en">Repository</span><span class="fr">Dépôt</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+
+      <article class="pcard reveal" data-cat="web" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-layers"/></svg></span><p class="pcard-meta"><span class="en">Duo project · BSc year 3</span><span class="fr">Binôme · L3</span></p></div>
+        <h3><span class="en">Timetable app</span><span class="fr">Appli d'emploi du temps</span></h3>
+        <p class="en">An Android application to manage and consult a class schedule, built in Kotlin.</p>
+        <p class="fr">Une application Android pour gérer et consulter un emploi du temps, développée en Kotlin.</p>
+        <ul class="tags"><li>Kotlin</li><li>Android</li></ul>
+      </article>
+
+      <article class="pcard reveal" data-cat="algo" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-globe"/></svg></span><p class="pcard-meta"><span class="en">Research · BSc year 2</span><span class="fr">Recherche · L2</span></p></div>
+        <h3><span class="en">The N-body problem</span><span class="fr">Le problème à N corps</span></h3>
+        <p class="en">Numerical simulation of gravitational systems with Euler and Runge-Kutta methods, and why a third body makes everything chaotic.</p>
+        <p class="fr">Simulation numérique de systèmes gravitationnels avec les méthodes d'Euler et de Runge-Kutta, et pourquoi un troisième corps rend tout chaotique.</p>
+        <ul class="tags"><li>Python</li><li><span class="en">Numerical methods</span><span class="fr">Méthodes numériques</span></li></ul>
+      </article>
+
+      <article class="pcard reveal" data-cat="systems" data-spot>
+        <div class="pcard-top"><span class="pcard-ic"><svg class="ic"><use href="#i-users"/></svg></span><p class="pcard-meta"><span class="en">Group project · BSc year 3</span><span class="fr">Projet de groupe · L3</span></p></div>
+        <h3><span class="en">Game editor in Java</span><span class="fr">Éditeur de jeu en Java</span></h3>
+        <p class="en">Object-oriented design of a level and scenario editor, built by a group with GitLab.</p>
+        <p class="fr">Conception orientée objet d'un éditeur de niveaux et de scénarios, en groupe avec GitLab.</p>
+        <ul class="tags"><li>Java</li><li>OOP</li><li>GitLab</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 03 · CAREER                                                   -->
+<!-- ============================================================ -->
+<section class="panel" id="career" aria-labelledby="career-title">
+  <div class="page-head wrap">
+    <p class="pill">03 · <span class="en">Career</span><span class="fr">Carrière</span></p>
+    <h1 id="career-title"><span class="en">One target, one <em>consistent story</em></span><span class="fr">Une cible, une <em>histoire cohérente</em></span></h1>
+    <p class="lead en">A real job ad drives my CV, cover letter, LinkedIn headline and pitch. Here is each piece, and what I learnt from people already doing the job.</p>
+    <p class="lead fr">Une vraie offre d'emploi guide mon CV, ma lettre, mon titre LinkedIn et mon pitch. Voici chaque pièce, et ce que m'ont appris des professionnels du métier.</p>
+  </div>
+
+  <div class="wrap">
+    <!-- Passer data-status à "done" au fur et à mesure : la barre se met à jour toute seule -->
+    <div class="progress-card reveal">
+      <div class="progress-top">
+        <span><span class="en">Career deliverables</span><span class="fr">Livrables carrière</span></span>
+        <strong data-progress-count>0 / 7</strong>
+      </div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <ol class="checklist" data-checklist>
+        <li data-status="todo"><span class="en">Job ad</span><span class="fr">Offre</span></li>
+        <li data-status="todo"><span class="en">CV in English</span><span class="fr">CV en anglais</span></li>
+        <li data-status="todo"><span class="en">Cover letter</span><span class="fr">Lettre</span></li>
+        <li data-status="done">LinkedIn</li>
+        <li data-status="todo"><span class="en">Interview 1</span><span class="fr">Entretien 1</span></li>
+        <li data-status="todo"><span class="en">Interview 2</span><span class="fr">Entretien 2</span></li>
+        <li data-status="todo"><span class="en">Pitch video</span><span class="fr">Vidéo pitch</span></li>
+      </ol>
+    </div>
+
+    <div class="career-grid">
+      <article class="card reveal" data-spot>
+        <div class="block-head"><span class="block-num">1</span><div><p class="eyebrow"><span class="en">Target</span><span class="fr">Cible</span></p><h2><span class="en">The job ad</span><span class="fr">L'offre d'emploi</span></h2></div></div>
+        <dl class="jobad">
+          <div><dt><span class="en">Position</span><span class="fr">Poste</span></dt><dd class="todo-inline">[Intitulé du poste]</dd></div>
+          <div><dt><span class="en">Company</span><span class="fr">Entreprise</span></dt><dd class="todo-inline">[Entreprise · Ville]</dd></div>
+          <div><dt><span class="en">Why this one</span><span class="fr">Pourquoi elle</span></dt><dd class="todo-inline">[2 lignes : lien avec ton projet et tes compétences]</dd></div>
+        </dl>
+        <p class="todo">Lien vers l'annonce, ou capture dans <code>assets/docs/job-ad.png</code>.</p>
+        <a class="btn btn-glass btn-sm" href="#" aria-disabled="true"><span class="en">Open the ad</span><span class="fr">Voir l'annonce</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+
+      <article class="card reveal" data-spot>
+        <div class="block-head"><span class="block-num">2</span><div><p class="eyebrow"><span class="en">Tailored to the ad</span><span class="fr">Adaptés à l'offre</span></p><h2><span class="en">CV &amp; cover letter</span><span class="fr">CV &amp; lettre</span></h2></div></div>
+        <div class="docs">
+          <a class="doc" href="assets/docs/CV_Mathieu_Brunot_EN.pdf" target="_blank" rel="noopener">
+            <span class="doc-ic"><svg class="ic"><use href="#i-file"/></svg></span>
+            <span><strong>Curriculum Vitae</strong><small>English · PDF</small></span>
+            <svg class="ic ic-dl"><use href="#i-download"/></svg>
+          </a>
+          <a class="doc" href="assets/docs/Cover_Letter_Mathieu_Brunot_EN.pdf" target="_blank" rel="noopener">
+            <span class="doc-ic"><svg class="ic"><use href="#i-file"/></svg></span>
+            <span><strong><span class="en">Cover letter</span><span class="fr">Lettre de motivation</span></strong><small>English · PDF</small></span>
+            <svg class="ic ic-dl"><use href="#i-download"/></svg>
+          </a>
+        </div>
+        <p class="todo">Déposer les 2 PDF dans <code>assets/docs/</code> avec ces noms. Version publique : sans téléphone ni adresse.</p>
+      </article>
+
+      <article class="card reveal" data-spot>
+        <div class="block-head"><span class="block-num">3</span><div><p class="eyebrow"><span class="en">Network</span><span class="fr">Réseau</span></p><h2>LinkedIn</h2></div></div>
+        <p class="en">My profile, kept in line with this portfolio, with my apprenticeship as current position.</p>
+        <p class="fr">Mon profil, aligné avec ce portfolio, avec mon alternance comme poste actuel.</p>
+        <a class="li-card" href="https://www.linkedin.com/in/mathieu-brunot-4477242b7" target="_blank" rel="noopener">
+          <img class="li-avatar" src="assets/img/portrait-sm.jpg" alt="" width="48" height="48">
+          <span class="li-text"><strong>Mathieu Brunot</strong><small><span class="en">Engineering apprentice · INP-ENSEEIHT</span><span class="fr">Élève ingénieur apprenti · INP-ENSEEIHT</span></small></span>
+          <svg class="ic"><use href="#i-linkedin"/></svg>
+        </a>
+      </article>
+
+      <article class="card reveal" data-spot>
+        <div class="block-head"><span class="block-num">5</span><div><p class="eyebrow"><span class="en">3 minutes · English</span><span class="fr">3 minutes · en anglais</span></p><h2><span class="en">Elevator pitch</span><span class="fr">Pitch vidéo</span></h2></div></div>
+        <div class="video-frame">
+          <!-- Remplacer par : <video controls preload="metadata" src="assets/docs/pitch.mp4" poster="assets/img/portrait.jpg"></video> -->
+          <div class="video-placeholder">
+            <span class="play"><svg class="ic"><use href="#i-play"/></svg></span>
+            <span><span class="en">Present · past · future</span><span class="fr">Présent · passé · futur</span></span>
+            <small><span class="en">Video coming soon</span><span class="fr">Vidéo bientôt disponible</span></small>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="block-num sm">4</span> My Job Glasses</p>
+      <h2><span class="en">Two conversations with <em>professionals</em></span><span class="fr">Deux échanges avec des <em>professionnels</em></span></h2>
+    </div>
+    <div class="interviews">
+      <article class="card interview reveal" data-spot>
+        <header><span class="avatar"><svg class="ic"><use href="#i-users"/></svg></span><div><h3 class="todo-inline">[Nom, poste]</h3><p class="muted todo-inline">[Entreprise · date]</p></div></header>
+        <dl>
+          <dt><span class="en">Why this person</span><span class="fr">Pourquoi cette personne</span></dt><dd class="todo-inline">[Ce qui dans son parcours rejoint ton poste cible]</dd>
+          <dt><span class="en">What I learnt</span><span class="fr">Ce que j'ai appris</span></dt><dd class="todo-inline">[2–3 enseignements concrets]</dd>
+          <dt><span class="en">What I will do next</span><span class="fr">Ce que je vais en faire</span></dt><dd class="todo-inline">[Une action concrète]</dd>
+        </dl>
+      </article>
+      <article class="card interview reveal" data-spot>
+        <header><span class="avatar"><svg class="ic"><use href="#i-users"/></svg></span><div><h3 class="todo-inline">[Nom, poste]</h3><p class="muted todo-inline">[Entreprise · date]</p></div></header>
+        <dl>
+          <dt><span class="en">Why this person</span><span class="fr">Pourquoi cette personne</span></dt><dd class="todo-inline">[Ce qui dans son parcours rejoint ton poste cible]</dd>
+          <dt><span class="en">What I learnt</span><span class="fr">Ce que j'ai appris</span></dt><dd class="todo-inline">[2–3 enseignements concrets]</dd>
+          <dt><span class="en">What I will do next</span><span class="fr">Ce que je vais en faire</span></dt><dd class="todo-inline">[Une action concrète]</dd>
+        </dl>
+      </article>
+    </div>
+
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="en">Path</span><span class="fr">Parcours</span></p>
+      <h2><span class="en">Experience &amp; education</span><span class="fr">Expériences &amp; formation</span></h2>
+    </div>
+    <ol class="timeline">
+      <li class="reveal is-current">
+        <time>2026 – 2029</time>
+        <div><h3><span class="en">Engineering degree in Digital Sciences, apprenticeship</span><span class="fr">Diplôme d'ingénieur Sciences du Numérique, par apprentissage</span></h3>
+        <p class="org">INP-ENSEEIHT, Toulouse</p></div>
+      </li>
+      <li class="reveal is-current">
+        <time>2026 →</time>
+        <div><h3><span class="en">Apprentice engineer</span><span class="fr">Ingénieur apprenti</span> <span class="todo-inline">[rôle]</span></h3>
+        <p class="org todo-inline">[Entreprise, ville]</p></div>
+      </li>
+      <li class="reveal">
+        <time>2025 – 2026</time>
+        <div><h3><span class="en">Head of Communication, Student Union</span><span class="fr">Responsable communication, BDE</span></h3>
+        <p class="org">EISPRISTIC, Université Savoie Mont Blanc</p>
+        <p class="en">Event communication, partnership search and follow-up, run alongside a dense semester.</p>
+        <p class="fr">Communication des événements, recherche et suivi des partenariats, mené en parallèle d'un semestre dense.</p></div>
+      </li>
+      <li class="reveal">
+        <time><span class="en">May – Jul 2025</span><span class="fr">Mai – juil. 2025</span></time>
+        <div><h3><span class="en">Web developer intern (React · TypeScript · Refine)</span><span class="fr">Stagiaire développeur web (React · TypeScript · Refine)</span></h3>
+        <p class="org">Université Savoie Mont Blanc</p>
+        <p class="en">SmartLab / LA-Scholar teaching platform: REST and real-time integration, Docker, GitLab.</p>
+        <p class="fr">Plateforme pédagogique SmartLab / LA-Scholar : intégration REST et temps réel, Docker, GitLab.</p></div>
+      </li>
+      <li class="reveal">
+        <time>2023 – 2026</time>
+        <div><h3><span class="en">BSc Computer Science, CMI track, with honours</span><span class="fr">Licence Informatique, parcours CMI, mention Bien</span></h3>
+        <p class="org">Université Savoie Mont Blanc, Chambéry</p>
+        <p class="en">Top of the class in year 2, 2nd in year 1. Operating systems, networks, cryptography, logic, graphs, databases, and a research project every year.</p>
+        <p class="fr">Major en L2, 2e en L1. Systèmes d'exploitation, réseaux, cryptographie, logique, graphes, bases de données, et un projet de recherche chaque année.</p></div>
+      </li>
+      <li class="reveal">
+        <time><span class="en">Summers 2022 – 2024</span><span class="fr">Étés 2022 – 2024</span></time>
+        <div><h3><span class="en">Seasonal jobs</span><span class="fr">Emplois saisonniers</span></h3>
+        <p class="org">A2P Connectique · Maison Chazal · Le Lido</p>
+        <p class="en">Cable assembly from technical drawings with quality control, order picking at high pace, restaurant team work during the rush.</p>
+        <p class="fr">Câblage sur plans avec contrôle qualité, préparation de commandes à cadence élevée, travail d'équipe en restauration pendant le rush.</p></div>
+      </li>
+      <li class="reveal">
+        <time>2023</time>
+        <div><h3><span class="en">Baccalauréat with honours</span><span class="fr">Baccalauréat, mention Bien</span></h3>
+        <p class="org"><span class="en">Computer Science &amp; Mathematics majors</span><span class="fr">Spécialités NSI &amp; Mathématiques</span></p></div>
+      </li>
+    </ol>
+
+    <div class="creds reveal">
+      <a class="cred" href="https://certs.duolingo.com/6msote133cz4ulap" target="_blank" rel="noopener" data-spot>
+        <strong><span class="en">English B2</span><span class="fr">Anglais B2</span></strong><span class="en">Duolingo English Test · 125/160 · March 2026</span><span class="fr">Duolingo English Test · 125/160 · mars 2026</span><svg class="ic"><use href="#i-arrow-up-right"/></svg>
+      </a>
+      <div class="cred" data-spot><strong>PSC1</strong><span class="en">French civil first aid certificate</span><span class="fr">Prévention et secours civiques niveau 1</span></div>
+      <div class="cred" data-spot><strong><span class="en">Driving licence B</span><span class="fr">Permis B</span></strong><span class="en">With my own car</span><span class="fr">Véhiculé</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 04 · MOBILITY                                                 -->
+<!-- ============================================================ -->
+<section class="panel" id="mobility" aria-labelledby="mobility-title">
+  <div class="page-head wrap">
+    <p class="pill">04 · <span class="en">Mobility</span><span class="fr">Mobilité</span></p>
+    <h1 id="mobility-title"><span class="en">Three ways to go <em>abroad</em></span><span class="fr">Trois façons de partir à l'<em>étranger</em></span></h1>
+    <p class="lead en">The degree requires 17 weeks abroad in semester 9. As an apprentice, each plan has to make sense for my employer too. Here are three options, from most academic to most company-driven.</p>
+    <p class="lead fr">Le diplôme exige 17 semaines à l'étranger en semestre 9. En tant qu'apprenti, chaque projet doit aussi avoir du sens pour mon employeur. Voici trois options, de la plus académique à la plus tournée vers l'entreprise.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="mobility">
+      <article class="mcard reveal" style="--c1: #3b82f6; --c2: #22d3ee">
+        <div class="mcard-top">
+          <span class="mcard-num">01</span>
+          <span class="coords">59.44° N · 24.75° E</span>
+          <h2>Tallinn</h2>
+          <p><span class="en">Estonia · Academic semester</span><span class="fr">Estonie · Semestre académique</span></p>
+        </div>
+        <div class="mcard-body">
+          <h3><span class="en">Why</span><span class="fr">Pourquoi</span></h3>
+          <p class="en">Estonia runs one of the most digital states in the world and hosts NATO's cyber defence centre of excellence. A semester of cybersecurity courses in Tallinn fits exactly where I want to specialise.</p>
+          <p class="fr">L'Estonie est l'un des États les plus numériques au monde et accueille le centre d'excellence cyber de l'OTAN. Un semestre de cours de cybersécurité à Tallinn correspond exactement à ma spécialisation visée.</p>
+          <h3><span class="en">Fit with my employer</span><span class="fr">Intérêt pour mon employeur</span></h3>
+          <p class="en">I would come back with specialist security modules the team can use directly, taught entirely in English.</p>
+          <p class="fr">Je reviendrais avec des modules de sécurité spécialisés, directement utiles à l'équipe, suivis entièrement en anglais.</p>
+          <p class="todo">Vérifier les partenariats ENSEEIHT et les dates par rapport au calendrier entreprise.</p>
+        </div>
+        <footer class="feas"><span class="en">Feasibility</span><span class="fr">Faisabilité</span><span class="meter" data-v="2"><i></i><i></i><i></i></span><b><span class="en">To confirm</span><span class="fr">À confirmer</span></b></footer>
+      </article>
+
+      <article class="mcard reveal" style="--c1: #f43f5e; --c2: #fb923c">
+        <div class="mcard-top">
+          <span class="mcard-num">02</span>
+          <span class="coords">45.50° N · 73.57° W</span>
+          <h2>Montréal</h2>
+          <p><span class="en">Canada · Exchange or research</span><span class="fr">Canada · Échange ou recherche</span></p>
+        </div>
+        <div class="mcard-body">
+          <h3><span class="en">Why</span><span class="fr">Pourquoi</span></h3>
+          <p class="en">A French-speaking city with a strong AI and security ecosystem, where I could build on the computer vision work of ERABLE and discover a North American engineering school.</p>
+          <p class="fr">Une ville francophone avec un écosystème IA et sécurité très riche, où je pourrais prolonger le travail de vision d'ERABLE et découvrir une école d'ingénieurs nord-américaine.</p>
+          <h3><span class="en">Fit with my employer</span><span class="fr">Intérêt pour mon employeur</span></h3>
+          <p class="en">Useful if the company works on AI or data; the shared language makes a short exchange easy to organise.</p>
+          <p class="fr">Pertinent si l'entreprise travaille sur l'IA ou la donnée ; la langue commune facilite l'organisation.</p>
+          <p class="todo">Regarder les accords Polytechnique Montréal / ÉTS avec l'N7 et le coût de la vie.</p>
+        </div>
+        <footer class="feas"><span class="en">Feasibility</span><span class="fr">Faisabilité</span><span class="meter" data-v="2"><i></i><i></i><i></i></span><b><span class="en">To confirm</span><span class="fr">À confirmer</span></b></footer>
+      </article>
+
+      <article class="mcard reveal" style="--c1: #10b981; --c2: #a3e635">
+        <div class="mcard-top">
+          <span class="mcard-num">03</span>
+          <span class="coords">—° N · —° E</span>
+          <h2 class="todo-inline">[Ville]</h2>
+          <p><span class="en">International site of my employer</span><span class="fr">Site international de mon employeur</span></p>
+        </div>
+        <div class="mcard-body">
+          <h3><span class="en">Why</span><span class="fr">Pourquoi</span></h3>
+          <p class="en">The most natural option for an apprentice: 17 weeks with a foreign team of my own company, working in English on a real mission.</p>
+          <p class="fr">L'option la plus naturelle pour un apprenti : 17 semaines dans une équipe étrangère de ma propre entreprise, en anglais, sur une vraie mission.</p>
+          <h3><span class="en">Fit with my employer</span><span class="fr">Intérêt pour mon employeur</span></h3>
+          <p class="en">No break in my apprenticeship, and I bring back knowledge of another site and a stronger internal network.</p>
+          <p class="fr">Aucune rupture dans l'alternance, et je rapporte la connaissance d'un autre site et un réseau interne renforcé.</p>
+          <p class="todo">Demander au tuteur quels sites internationaux existent et si un détachement est possible.</p>
+        </div>
+        <footer class="feas"><span class="en">Feasibility</span><span class="fr">Faisabilité</span><span class="meter" data-v="3"><i></i><i></i><i></i></span><b><span class="en">Most realistic</span><span class="fr">La plus réaliste</span></b></footer>
+      </article>
+    </div>
+
+    <div class="callout reveal">
+      <span class="callout-ic"><svg class="ic"><use href="#i-plane"/></svg></span>
+      <p class="en"><b>Language readiness:</b> the degree requires English B2+ by semester 9. I already hold a B2 (Duolingo English Test, 125/160) and aim to raise it before leaving.</p>
+      <p class="fr"><b>Niveau de langue :</b> le diplôme exige l'anglais B2+ en semestre 9. J'ai déjà un B2 (Duolingo English Test, 125/160) et vise plus haut avant le départ.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 05 · PASSIONS                                                 -->
+<!-- ============================================================ -->
+<section class="panel" id="passions" aria-labelledby="passions-title">
+  <div class="page-head wrap">
+    <p class="pill">05 · Passions</p>
+    <h1 id="passions-title"><span class="en">Outside the <em>code</em> (mostly)</span><span class="fr">En dehors du <em>code</em> (presque)</span></h1>
+    <p class="lead en">I grew up in Savoie, between mountains and animals. What I do in my free time says a lot about how I work: I like problems with a clear goal and many ways to get there.</p>
+    <p class="lead fr">J'ai grandi en Savoie, entre montagnes et animaux. Mes loisirs disent beaucoup de ma façon de travailler : j'aime les problèmes au but clair et aux mille chemins possibles.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="passions">
+      <article class="passion p-cyber reveal" data-spot>
+        <span class="passion-ic"><svg class="ic"><use href="#i-shield"/></svg></span>
+        <div>
+          <h2><span class="en">Cybersecurity, self-taught</span><span class="fr">La cybersécurité, en autodidacte</span></h2>
+          <p class="en">Regular rooms on TryHackMe: networks, Linux, web vulnerabilities. It started as curiosity and became the direction I want for my career. Next step: CTF competitions with the school's cyber club.</p>
+          <p class="fr">Des « rooms » TryHackMe régulières : réseaux, Linux, vulnérabilités web. C'était de la curiosité, c'est devenu mon cap professionnel. Prochaine étape : les CTF avec le club cyber de l'école.</p>
+          <a class="plink" href="https://github.com/Maz0ky/THM-Courses" target="_blank" rel="noopener"><span class="en">My THM notes</span><span class="fr">Mes notes THM</span><svg class="ic"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+      </article>
+      <article class="passion reveal" data-spot>
+        <span class="passion-ic"><svg class="ic"><use href="#i-crown"/></svg></span>
+        <h2><span class="en">Chess</span><span class="fr">Échecs</span></h2>
+        <p class="en">Planning a few moves ahead, and learning from every lost game.</p>
+        <p class="fr">Anticiper quelques coups, et apprendre de chaque partie perdue.</p>
+      </article>
+      <article class="passion reveal" data-spot>
+        <span class="passion-ic"><svg class="ic"><use href="#i-puzzle"/></svg></span>
+        <h2><span class="en">Puzzles &amp; brain teasers</span><span class="fr">Puzzles &amp; casse-têtes</span></h2>
+        <p class="en">The same pleasure as debugging: staring at a problem until it clicks.</p>
+        <p class="fr">Le même plaisir que le débogage : fixer un problème jusqu'au déclic.</p>
+      </article>
+      <article class="passion reveal" data-spot>
+        <span class="passion-ic"><svg class="ic"><use href="#i-mountain"/></svg></span>
+        <h2><span class="en">Hiking</span><span class="fr">Randonnée</span></h2>
+        <p class="en">Trails in the Alps around Chambéry, now the Pyrenees from Toulouse.</p>
+        <p class="fr">Les Alpes autour de Chambéry, et maintenant les Pyrénées depuis Toulouse.</p>
+      </article>
+      <article class="passion reveal" data-spot>
+        <span class="passion-ic"><svg class="ic"><use href="#i-ball"/></svg></span>
+        <h2>Basketball</h2>
+        <p class="en">A team sport where communication matters as much as skill.</p>
+        <p class="fr">Un sport collectif où la communication compte autant que la technique.</p>
+      </article>
+      <article class="passion p-wide reveal" data-spot>
+        <span class="passion-ic"><svg class="ic"><use href="#i-zap"/></svg></span>
+        <div>
+          <h2>Hackathons</h2>
+          <p class="en">Two nights at the <i>Nuit de l'Info</i>: build something useful before sunrise, as a team.</p>
+          <p class="fr">Deux <i>Nuits de l'Info</i> : construire quelque chose d'utile avant l'aube, en équipe.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 06 · CIVIC ENGAGEMENT                                         -->
+<!-- ============================================================ -->
+<section class="panel" id="civic" aria-labelledby="civic-title">
+  <div class="page-head wrap">
+    <p class="pill">06 · <span class="en">Civic Engagement</span><span class="fr">Engagement citoyen</span></p>
+    <h1 id="civic-title"><span class="en">Giving time to <em>others</em></span><span class="fr">Donner du temps aux <em>autres</em></span></h1>
+    <p class="lead en">The engineering degree asks for 40 hours of civic engagement by semester 9. This tab tracks what I have done and what I plan.</p>
+    <p class="lead fr">Le diplôme d'ingénieur demande 40 heures d'engagement citoyen d'ici le semestre 9. Cet onglet suit ce que j'ai fait et ce que je prévois.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="civic-layout">
+      <!-- Mettre à jour data-hours : l'anneau se met à jour tout seul -->
+      <div class="ring-card reveal" data-hours="0" data-goal="40">
+        <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><linearGradient id="ring-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color: var(--accent)"/><stop offset="1" style="stop-color: var(--accent-2)"/></linearGradient></defs>
+          <circle cx="60" cy="60" r="52" class="ring-bg"/>
+          <circle cx="60" cy="60" r="52" class="ring-fg"/>
+        </svg>
+        <div class="ring-label"><strong data-hours-text>0</strong><span>/ 40 h</span></div>
+        <p class="muted"><span class="en">Hours validated</span><span class="fr">Heures validées</span></p>
+      </div>
+
+      <div class="civic-cols">
+        <div>
+          <h2 class="col-title"><span class="en">Done</span><span class="fr">Réalisé</span></h2>
+          <article class="card civic reveal" data-spot>
+            <span class="civic-ic"><svg class="ic"><use href="#i-mega"/></svg></span>
+            <div>
+              <p class="eyebrow"><span class="en">2025 – 2026 · Student Union</span><span class="fr">2025 – 2026 · BDE</span></p>
+              <h3><span class="en">Head of Communication</span><span class="fr">Responsable communication</span></h3>
+              <p class="en">A year volunteering for the student association of my faculty: promoting events, finding partners, and keeping students informed.</p>
+              <p class="fr">Une année bénévole pour l'association étudiante de ma faculté : promotion des événements, recherche de partenaires, information des étudiants.</p>
+            </div>
+          </article>
+          <article class="card civic reveal" data-spot>
+            <span class="civic-ic"><svg class="ic"><use href="#i-aid"/></svg></span>
+            <div>
+              <p class="eyebrow">Certification</p>
+              <h3><span class="en">PSC1 first aid</span><span class="fr">PSC1 — premiers secours</span></h3>
+              <p class="en">Trained to react and give first aid in an emergency, a skill I can use anywhere.</p>
+              <p class="fr">Formé à réagir et porter secours en cas d'urgence, une compétence utile partout.</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <h2 class="col-title"><span class="en">Planned</span><span class="fr">Prévu</span></h2>
+          <article class="card civic planned reveal" data-spot>
+            <span class="civic-ic"><svg class="ic"><use href="#i-shield"/></svg></span>
+            <div>
+              <p class="eyebrow"><span class="en">Idea</span><span class="fr">Idée</span></p>
+              <h3><span class="en">Digital safety workshops</span><span class="fr">Ateliers de sécurité numérique</span></h3>
+              <p class="en">Teach basic cyber hygiene (passwords, phishing, updates) to high-school students or seniors, with an association.</p>
+              <p class="fr">Transmettre les bons réflexes cyber (mots de passe, hameçonnage, mises à jour) à des lycéens ou des seniors, avec une association.</p>
+              <p class="todo">Trouver une association partenaire et une date, vérifier que les heures comptent pour le RSE.</p>
+            </div>
+          </article>
+          <article class="card civic planned reveal" data-spot>
+            <span class="civic-ic"><svg class="ic"><use href="#i-heart"/></svg></span>
+            <div>
+              <p class="eyebrow"><span class="en">Idea</span><span class="fr">Idée</span></p>
+              <h3 class="todo-inline">[Ton 2e engagement]</h3>
+              <p class="todo">Tutorat, événement caritatif, association de l'N7… à décrire une fois fixé.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <p class="pill"><span class="pulse"></span><span class="en">Open to exchanges</span><span class="fr">Ouvert aux échanges</span></p>
+      <p class="footer-title"><span class="en">Let's <em>talk</em>.</span><span class="fr">Parlons-en<em>.</em></span></p>
+      <ul class="socials">
+        <li><a class="btn btn-primary" href="#" data-mail="brunotmathieu340|gmail.com"><svg class="ic"><use href="#i-mail"/></svg>Email</a></li>
+        <li><a class="btn btn-glass" href="https://www.linkedin.com/in/mathieu-brunot-4477242b7" target="_blank" rel="noopener"><svg class="ic"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+        <li><a class="btn btn-glass" href="https://github.com/Maz0ky" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg>GitHub</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Mathieu Brunot · <span class="en">Hand-coded, self-hosted, no trackers.</span><span class="fr">Codé à la main, auto-hébergé, sans traceurs.</span></span>
+      <span><span class="en">Last updated: September 2026</span><span class="fr">Mis à jour : septembre 2026</span></span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Image">
+  <button type="button" class="lb-close" aria-label="Close" data-label-fr="Fermer">×</button>
+  <img alt="">
+  <p class="lb-cap"></p>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
