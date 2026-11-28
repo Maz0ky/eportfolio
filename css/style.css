@@ -448,6 +448,7 @@ p.todo-inline, h3.todo-inline, h2.todo-inline { display: inline-block; }
 .jobad div { display: grid; grid-template-columns: 120px 1fr; gap: 10px; font-size: .92rem; }
 .jobad dt { color: var(--muted); font-size: .84rem; }
 .jobad dd { margin: 0; justify-self: start; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .card .btn { margin-top: 16px; }
 
 .docs { display: grid; gap: 10px; }

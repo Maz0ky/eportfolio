@@ -47,7 +47,7 @@ visibles en ligne : **les retirer avant le rendu**.
 |---|---|
 | Welcome | Nom de l'entreprise d'alternance (hero + carte « Now / Maintenant ») |
 | Projects | Missions en entreprise (méthode STAR, validé par ton tuteur) |
-| Career | Offre d'emploi réelle (titre, entreprise, lien/capture) ; `assets/docs/CV_Mathieu_Brunot_EN.pdf` et `Cover_Letter_Mathieu_Brunot_EN.pdf` **sans téléphone ni adresse** ; 2 entretiens My Job Glasses ; vidéo pitch 3 min (`<video>` dans `.video-frame`) ; passer les `data-status` de la checklist à `done` (la barre de progression se met à jour seule) |
+| Career | 2 échanges avec des professionnels (contacts LinkedIn / mail, cf. ../contexte_entretiens.md) ; vidéo pitch 3 min (`<video>` dans `.video-frame`) ; passer les `data-status` restants de la checklist à `done` (offre, CV et lettres EN/FR : faits) |
 | Mobility | Vérifier les partenariats N7 (Tallinn, Montréal) et le site international de l'employeur |
 | Civic | Heures validées : changer `data-hours="0"` sur `.ring-card` (l'anneau se met à jour seul) ; 2e engagement |
 
