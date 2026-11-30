@@ -573,8 +573,20 @@ a.cred:hover { border-color: var(--border-2); }
 .p-cyber .plink { color: #a5f3fc; }
 .p-wide { grid-column: 1 / -1; display: flex; align-items: center; gap: 22px; }
 .p-wide .passion-ic { margin: 0; }
+.passion.has-bg { color: #fff; border-color: rgba(255,255,255,.1); background: #0b0b16; display: flex; flex-direction: column; justify-content: flex-end; min-height: 250px; }
+.passion.has-bg.p-cyber { justify-content: space-between; }
+.passion.has-bg.p-wide { flex-direction: row; align-items: center; justify-content: flex-start; min-height: 200px; }
+.passion-bg { position: absolute; inset: 0; z-index: -3; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; transition: transform .6s; }
+.passion.has-bg::after { content: ""; position: absolute; inset: 0; z-index: -2; border-radius: inherit; background: linear-gradient(to top, rgba(8,8,18,.93) 15%, rgba(8,8,18,.6) 60%, rgba(8,8,18,.35)); }
+.p-cyber.has-bg::after { background: radial-gradient(70% 70% at 100% 0%, rgba(124,92,255,.45), transparent 60%), linear-gradient(to top, rgba(8,8,18,.95) 20%, rgba(8,8,18,.62)); }
+.p-wide.has-bg::after { background: linear-gradient(to right, rgba(8,8,18,.93) 30%, rgba(8,8,18,.55)); }
+.passion.has-bg:hover .passion-bg { transform: scale(1.05); }
+.passion.has-bg .passion-ic { color: #fff; background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.22); }
+.passion.has-bg h2 { color: #fff; }
+.passion.has-bg p { color: rgba(255,255,255,.82); }
+.passions-credit { padding: 14px 4px 0; }
 @media (max-width: 960px) { .passions { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 560px) { .passions { grid-template-columns: 1fr; } .p-cyber { grid-column: auto; grid-row: auto; } .p-wide { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 560px) { .passions { grid-template-columns: 1fr; } .p-cyber { grid-column: auto; grid-row: auto; } .p-wide, .passion.has-bg.p-wide { flex-direction: column; align-items: flex-start; } .p-wide.has-bg::after { background: linear-gradient(to top, rgba(8,8,18,.93) 30%, rgba(8,8,18,.55)); } }
 
 /* ---------- Civic ---------- */
 .civic-layout { display: grid; grid-template-columns: 280px 1fr; gap: 24px; align-items: start; }
