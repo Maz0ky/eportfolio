@@ -178,6 +178,21 @@
     lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
   }
 
+  /* ---------- YouTube: the embed needs a Referer (error 153 on file://) ---------- */
+  if (location.protocol === 'file:') {
+    $$('.video-frame iframe[src*="/embed/"]').forEach(function (f) {
+      var id = f.src.split('/embed/')[1].split(/[?&#]/)[0];
+      var a = document.createElement('a');
+      a.className = 'video-placeholder';
+      a.href = 'https://youtu.be/' + id;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.innerHTML = '<span class="play"><svg class="ic"><use href="#i-play"/></svg></span>' +
+        '<span><span class="en">Watch on YouTube</span><span class="fr">Voir sur YouTube</span></span>';
+      f.replaceWith(a);
+    });
+  }
+
   /* ---------- Email (assembled at runtime to limit scraping) ---------- */
   $$('[data-mail]').forEach(function (a) {
     var parts = a.dataset.mail.split('|');
